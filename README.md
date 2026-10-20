@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-I'am currently learning DSA and Web development
+currently working on data science and ai projects
 
 
 ## 🌐 Socials:
